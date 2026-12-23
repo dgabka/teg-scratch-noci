@@ -1,3 +1,3 @@
 # Scratch
 
-Run the script to instal the tool.
+Run the script to install the tool.
